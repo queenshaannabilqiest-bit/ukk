@@ -1,0 +1,118 @@
+/* Pengaturan dasar seluruh halaman */
+body {
+    font-family: Arial, sans-serif; /* Jenis huruf */
+    font-size: 13px; /* Ukuran huruf dasar */
+    margin: 0; /* Hilangkan margin bawaan */
+    padding: 20px; /* Jarak isi dari tepi */
+    color: #222; /* Warna teks */
+}
+
+/* Kop aplikasi di tengah */
+.header {
+    text-align: center; /* Rata tengah */
+}
+
+/* Logo sekolah */
+.logo {
+    font-size: 36px; /* Ukuran logo */
+}
+
+/* Judul aplikasi */
+.header h1 {
+    font-size: 14px; /* Ukuran judul */
+    margin: 4px 0 0; /* Jarak atas kecil */
+}
+
+/* Nama sekolah */
+.header h2 {
+    font-size: 14px; /* Ukuran nama sekolah */
+    margin: 0; /* Tanpa margin */
+}
+
+/* Alamat sekolah */
+.header p {
+    font-size: 10px; /* Huruf kecil */
+    margin: 2px 0 6px; /* Jarak atas bawah */
+}
+
+/* Garis ganda di bawah kop */
+.garis {
+    border: 0; /* Hilangkan gaya bawaan */
+    border-top: 3px double #000; /* Garis ganda hitam */
+}
+
+/* Form input dibuat di tengah halaman */
+.form-input {
+    width: 220px; /* Lebar form */
+    margin: 20px auto; /* Posisi tengah */
+}
+
+/* Label form */
+.form-input label {
+    display: block; /* Tampil per baris */
+    font-size: 10px; /* Huruf kecil */
+    margin-top: 8px; /* Jarak atas */
+}
+
+/* Kotak input form */
+.form-input input {
+    width: 100%; /* Selebar form */
+    padding: 4px; /* Jarak isi */
+    box-sizing: border-box; /* Padding ikut dihitung dalam lebar */
+    border: 1px solid #999; /* Garis tepi */
+}
+
+/* Tombol tambah data */
+.form-input button {
+    margin-top: 10px; /* Jarak atas */
+    padding: 6px 12px; /* Ukuran tombol */
+    background: #4caf50; /* Hijau */
+    color: #fff; /* Teks putih */
+    border: 0; /* Tanpa garis tepi */
+    border-radius: 3px; /* Sudut membulat */
+    cursor: pointer; /* Kursor tangan */
+}
+
+/* Tabel data */
+table {
+    width: 100%; /* Selebar kontainer */
+    border-collapse: collapse; /* Garis tabel menyatu */
+}
+
+/* Sel header dan data tabel */
+th, td {
+    border: 1px solid #ddd; /* Garis tipis */
+    padding: 6px 8px; /* Jarak isi sel */
+    text-align: left; /* Rata kiri */
+}
+
+/* Header tabel */
+th {
+    background: #f4f4f4; /* Abu-abu muda */
+}
+
+/* Teks Lulus berwarna hijau */
+.lulus {
+    color: green; /* Hijau */
+}
+
+/* Teks Tidak Lulus berwarna merah */
+.tidak-lulus {
+    color: red; /* Merah */
+}
+
+/* Halaman detail memakai tabel yang tidak selebar layar */
+.halaman-detail table {
+    width: auto; /* Lebar mengikuti isi */
+}
+
+/* Ukuran gambar logo sekolah */
+.logo img {
+    width: 55px; /* Lebar logo */
+    height: auto; /* Tinggi menyesuaikan proporsi */
+}
+
+/* Ringkasan rata-rata tertinggi dan terendah di bawah tabel */
+.statistik {
+    margin-top: 12px; /* Jarak atas */
+}
